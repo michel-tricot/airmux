@@ -18,7 +18,7 @@ airmux-runtime = { workspace = true }
 [dependency-groups]
 backend = ["airmux"]
 dev = [
-  "ruff>=0.16.8",
+  "ruff>=0.17.6",
   "ty>=0.0.50",
   "pytest", "pytest-asyncio", "httpx2[http2]>=2.13", "aioresponses", "pytest-xdist", "respx", "anyio",
   "jsonschema",
